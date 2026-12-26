@@ -6,6 +6,9 @@ I completed a **Full Stack Development internship at CodeAlpha**, where I built 
 
 I am open to **Software Engineer / Full-Stack / MERN Stack Developer internship** opportunities.
 
+- 🔭 Currently working on final-year projects and improving full-stack skills
+- 🌱 Learning advanced React and backend development
+
 ## 🛠️ Technology Stack
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
