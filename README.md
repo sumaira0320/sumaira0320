@@ -48,4 +48,6 @@ I am open to **Software Engineer / Full-Stack / MERN Stack Developer internship*
 
 ### 🚀 Building software that solves real-world problems.
 
+## 🤝 Connect with me
+
 📫 LinkedIn: https://www.linkedin.com/in/sumaira-ghazal-b05b15407
