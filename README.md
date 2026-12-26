@@ -1,16 +1,12 @@
-## Hi there 👋
-
-<!--
-**sumaira0320/sumaira0320** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hi, I'm Sumaira Ghazal 👋
+🎓 BSIT Final Year Student at Baba Guru Nanak University, Nankana Sahib
+💻 Full-Stack Web Developer — MERN Stack & Django
+🚀 Built Estate Hub (estatehub.site), Aura e-commerce platform, and ConnectHub during CodeAlpha Full Stack Development internship
+🔍 Seeking Software Engineer / Full-Stack / MERN internship opportunities
+## Tech Stack
+React.js • Node.js • Express.js • MongoDB • Python • Django • PHP • Laravel • MySQL • JavaScript • HTML5 • CSS3 • Git • GitHub
+## Featured Projects
+- Estate Hub — live property management system: https://estatehub.site
+- Aura — Django e-commerce platform with cart, checkout and store manager dashboard
+- ConnectHub — full-stack web application built during CodeAlpha internship
+📫 LinkedIn: https://www.linkedin.com/in/sumaira-ghazal-b05b15407
