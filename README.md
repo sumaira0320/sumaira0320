@@ -30,9 +30,10 @@ I am open to **Software Engineer / Full-Stack / MERN Stack Developer internship*
 
 | Project | Description | Built With |
 | --- | --- | --- |
-| **[Estate Hub](https://estatehub.site)** | Live property management system with listings and search, deployed online | React, Node.js, Express, MongoDB |
-| **Aura** | E-commerce platform with cart, checkout and store manager dashboard, built during CodeAlpha internship | Django, Python, HTML5, CSS3, JavaScript |
-| **ConnectHub** | Full-stack web application built during CodeAlpha Full Stack Development internship | Full-Stack Web Technologies |
+| **[Estate Hub](https://estatehub.site)** | Live property management system with listings and search, deployed online | React, Node.js, Express, MySQL |
+| **[Aura](https://github.com/sumaira0320/Aura)** | E-commerce platform with cart, checkout and store manager dashboard, built during CodeAlpha internship | Django, Python, HTML5, CSS3, JavaScript |
+| **[ConnectHub](https://connecthub-tan.vercel.app)** | Full-stack web application built during CodeAlpha Full Stack Development internship | Full-Stack Web Technologies |
+| **[Portfolio](https://sumaira-portfolio-beta.vercel.app)** | Personal portfolio website showcasing live projects, skills and certifications | Next.js, React |
 
 ## 🏆 Certifications
 
